@@ -1,4 +1,4 @@
-const pool = require('./db');
+const pool = require('./bd');
 
 async function realizarPruebasDirectas() {
   console.log('🧪 Iniciando pruebas directas a MySQL...\n');
